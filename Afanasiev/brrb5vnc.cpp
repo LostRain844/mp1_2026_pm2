@@ -1,17 +1,6 @@
 //попытка написать бинарный поиск для отсортированного массива
 #include"stdio.h"
 
-//int main() {
-//	int zadan = 1;
-//	int lev;
-//	int prav;
-//	int bm = (lev + prav)\\2;
-//	while (flag == 1)
-//		if (A[bm] == zadan) { printf("%d", bm); }
-//
-//	if (bm)
-//
-//}
 
 
 //#include"stdio.h"
